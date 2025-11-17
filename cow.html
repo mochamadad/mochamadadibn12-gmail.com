@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gambar Sapi</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        .cow-container {
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        svg {
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.2));
+        }
+        
+        .info {
+            margin-top: 30px;
+            color: #666;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐄 Gambar Sapi</h1>
+        <div class="cow-container">
+            <svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Body -->
+                <ellipse cx="200" cy="180" rx="120" ry="80" fill="#f5f5f5" stroke="#333" stroke-width="3"/>
+                
+                <!-- Head -->
+                <ellipse cx="280" cy="140" rx="60" ry="50" fill="#f5f5f5" stroke="#333" stroke-width="3"/>
+                
+                <!-- Snout -->
+                <ellipse cx="320" cy="150" rx="30" ry="25" fill="#ffb6c1" stroke="#333" stroke-width="2"/>
+                <circle cx="310" cy="145" r="4" fill="#333"/>
+                <circle cx="330" cy="145" r="4" fill="#333"/>
+                
+                <!-- Eyes -->
+                <circle cx="270" cy="125" r="8" fill="#333"/>
+                <circle cx="273" cy="123" r="3" fill="white"/>
+                <circle cx="300" cy="125" r="8" fill="#333"/>
+                <circle cx="303" cy="123" r="3" fill="white"/>
+                
+                <!-- Ears -->
+                <ellipse cx="250" cy="100" rx="15" ry="25" fill="#f5f5f5" stroke="#333" stroke-width="2" transform="rotate(-20 250 100)"/>
+                <ellipse cx="310" cy="100" rx="15" ry="25" fill="#f5f5f5" stroke="#333" stroke-width="2" transform="rotate(20 310 100)"/>
+                
+                <!-- Horns -->
+                <path d="M 245 95 Q 235 80 240 70" fill="none" stroke="#8b7355" stroke-width="4" stroke-linecap="round"/>
+                <path d="M 315 95 Q 325 80 320 70" fill="none" stroke="#8b7355" stroke-width="4" stroke-linecap="round"/>
+                
+                <!-- Spots -->
+                <ellipse cx="160" cy="160" rx="25" ry="20" fill="#333" opacity="0.8"/>
+                <ellipse cx="210" cy="190" rx="30" ry="25" fill="#333" opacity="0.8"/>
+                <ellipse cx="180" cy="210" rx="20" ry="15" fill="#333" opacity="0.8"/>
+                <ellipse cx="240" cy="170" rx="22" ry="18" fill="#333" opacity="0.8"/>
+                
+                <!-- Legs -->
+                <rect x="140" y="240" width="20" height="50" rx="5" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+                <rect x="180" y="240" width="20" height="50" rx="5" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+                <rect x="220" y="240" width="20" height="50" rx="5" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+                <rect x="260" y="240" width="20" height="50" rx="5" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+                
+                <!-- Hooves -->
+                <rect x="140" y="285" width="20" height="10" fill="#333"/>
+                <rect x="180" y="285" width="20" height="10" fill="#333"/>
+                <rect x="220" y="285" width="20" height="10" fill="#333"/>
+                <rect x="260" y="285" width="20" height="10" fill="#333"/>
+                
+                <!-- Tail -->
+                <path d="M 90 180 Q 60 190 50 220" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="50" cy="225" rx="8" ry="12" fill="#333"/>
+                
+                <!-- Udder -->
+                <ellipse cx="200" cy="250" rx="30" ry="20" fill="#ffb6c1" stroke="#333" stroke-width="2"/>
+                <circle cx="190" cy="260" r="5" fill="#ff69b4"/>
+                <circle cx="210" cy="260" r="5" fill="#ff69b4"/>
+            </svg>
+        </div>
+        <div class="info">
+            <p>Sapi yang lucu dan menggemaskan! 🌾</p>
+        </div>
+    </div>
+</body>
+</html>
