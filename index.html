@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gambar Sapi</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        .cow-container {
+            display: inline-block;
+            padding: 20px;
+            background: #f0f8ff;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        svg {
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+        }
+        
+        .info {
+            margin-top: 20px;
+            color: #666;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐄 Gambar Sapi</h1>
+        <div class="cow-container">
+            <svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Tubuh sapi -->
+                <ellipse cx="200" cy="180" rx="120" ry="80" fill="#8B4513" stroke="#654321" stroke-width="3"/>
+                
+                <!-- Kepala sapi -->
+                <ellipse cx="100" cy="140" rx="60" ry="50" fill="#A0522D" stroke="#654321" stroke-width="3"/>
+                
+                <!-- Telinga kiri -->
+                <ellipse cx="70" cy="110" rx="20" ry="30" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+                
+                <!-- Telinga kanan -->
+                <ellipse cx="130" cy="110" rx="20" ry="30" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+                
+                <!-- Tanduk kiri -->
+                <path d="M 60 100 Q 50 80 55 60" fill="none" stroke="#F5DEB3" stroke-width="6" stroke-linecap="round"/>
+                
+                <!-- Tanduk kanan -->
+                <path d="M 140 100 Q 150 80 145 60" fill="none" stroke="#F5DEB3" stroke-width="6" stroke-linecap="round"/>
+                
+                <!-- Mata kiri -->
+                <circle cx="85" cy="135" r="8" fill="white"/>
+                <circle cx="87" cy="135" r="5" fill="black"/>
+                
+                <!-- Mata kanan -->
+                <circle cx="115" cy="135" r="8" fill="white"/>
+                <circle cx="117" cy="135" r="5" fill="black"/>
+                
+                <!-- Hidung -->
+                <ellipse cx="100" cy="160" rx="25" ry="20" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+                <circle cx="92" cy="158" r="5" fill="#654321"/>
+                <circle cx="108" cy="158" r="5" fill="#654321"/>
+                
+                <!-- Mulut -->
+                <path d="M 100 165 Q 95 170 90 168" fill="none" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                <path d="M 100 165 Q 105 170 110 168" fill="none" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                
+                <!-- Bintik-bintik di tubuh -->
+                <ellipse cx="180" cy="160" rx="25" ry="20" fill="#654321" opacity="0.6"/>
+                <ellipse cx="230" cy="170" rx="30" ry="25" fill="#654321" opacity="0.6"/>
+                <ellipse cx="200" cy="200" rx="20" ry="15" fill="#654321" opacity="0.6"/>
+                <ellipse cx="260" cy="190" rx="25" ry="20" fill="#654321" opacity="0.6"/>
+                
+                <!-- Kaki depan kiri -->
+                <rect x="140" y="230" width="20" height="60" rx="5" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+                <rect x="140" y="280" width="20" height="15" rx="3" fill="#654321"/>
+                
+                <!-- Kaki depan kanan -->
+                <rect x="180" y="230" width="20" height="60" rx="5" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+                <rect x="180" y="280" width="20" height="15" rx="3" fill="#654321"/>
+                
+                <!-- Kaki belakang kiri -->
+                <rect x="240" y="230" width="20" height="60" rx="5" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+                <rect x="240" y="280" width="20" height="15" rx="3" fill="#654321"/>
+                
+                <!-- Kaki belakang kanan -->
+                <rect x="280" y="230" width="20" height="60" rx="5" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+                <rect x="280" y="280" width="20" height="15" rx="3" fill="#654321"/>
+                
+                <!-- Ekor -->
+                <path d="M 310 170 Q 340 160 350 180 Q 355 190 345 195" fill="none" stroke="#8B4513" stroke-width="8" stroke-linecap="round"/>
+                <ellipse cx="345" cy="198" rx="8" ry="12" fill="#654321"/>
+                
+                <!-- Ambing (opsional) -->
+                <ellipse cx="220" cy="235" rx="15" ry="10" fill="#FFB6C1" stroke="#654321" stroke-width="1"/>
+            </svg>
+        </div>
+        <div class="info">
+            <p>🌾 Sapi adalah hewan ternak yang sangat bermanfaat</p>
+            <p>🥛 Menghasilkan susu, daging, dan membantu pertanian</p>
+        </div>
+    </div>
+</body>
+</html>
